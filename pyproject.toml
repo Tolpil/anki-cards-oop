@@ -19,3 +19,7 @@ dependencies = [
 [project.scripts]
 anki = "anki.main:main"
 
+
+[tool.setuptools.package-data]
+anki = ["words.txt"]
+
